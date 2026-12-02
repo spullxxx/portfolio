@@ -311,6 +311,130 @@ export const featuredProjects: FeaturedProject[] = [
     image: "/projects/odan.webp",
     accent: "#06b6d4",
   },
+  {
+    slug: "apolify-crm",
+    title: "Apolify CRM",
+    subtitle: {
+      pt: "CRM multi-tenant e multicálculo para corretoras de seguros.",
+      en: "Multi-tenant CRM and multi-calculation engine for insurance brokerages.",
+    },
+    description: [
+      {
+        pt: "O Apolify CRM centraliza toda a operação de uma corretora de seguros num único painel: captação de leads, **Kanban comercial**, carteira de apólices, renovações e controle de comissões.",
+        en: "Apolify CRM centralizes an insurance brokerage's entire operation in a single workspace: lead intake, **commercial Kanban**, policy portfolio, renewals, and commission tracking.",
+      },
+      {
+        pt: "Conta com motor de **cotação multicálculo** desacoplado por adaptadores de seguradoras para comparar propostas lado a lado, além de central de WhatsApp integrada à carteira.",
+        en: "It features a **multi-calculation quoting** engine decoupled via carrier adapters to compare proposals side by side, plus a WhatsApp hub linked directly to each portfolio.",
+      },
+      {
+        pt: "A arquitetura separa dados por organização (multi-tenant), usa **PostgreSQL** como fonte principal, autenticação com Argon2 e MFA, e exporta indicadores em PDF e Excel.",
+        en: "The architecture isolates data per organization (multi-tenant), uses **PostgreSQL** as the primary store, Argon2 + MFA authentication, and exports metrics to PDF and Excel.",
+      },
+    ],
+    featuresLead: { pt: "Principais recursos:", en: "Key features:" },
+    features: [
+      {
+        title: { pt: "Comercial & Cotações", en: "Commercial & Quoting" },
+        items: [
+          { pt: "Kanban de oportunidades", en: "Opportunity Kanban" },
+          { pt: "Multicálculo em tempo real", en: "Real-time multi-calculation" },
+          { pt: "Apólices e renovações", en: "Policies and renewals" },
+        ],
+      },
+      {
+        title: { pt: "Operação & Rede", en: "Operations & Network" },
+        items: [
+          { pt: "Visão Master multi-agência", en: "Multi-agency Master View" },
+          { pt: "Central de WhatsApp", en: "WhatsApp Hub" },
+          { pt: "Biblioteca de documentos", en: "Document library" },
+        ],
+      },
+      {
+        title: { pt: "Stack", en: "Stack" },
+        items: [same("React 19 + TypeScript"), same("NestJS 12 + Express 5"), same("PostgreSQL")],
+      },
+      {
+        title: { pt: "Segurança", en: "Security" },
+        items: [
+          { pt: "Isolamento multi-tenant", en: "Multi-tenant isolation" },
+          same("Argon2 + MFA"),
+          { pt: "Acesso por carteira", en: "Portfolio-scoped access" },
+        ],
+      },
+    ],
+    closing: {
+      pt: "Projetado para substituir planilhas paralelas e dar visibilidade real do funil até a comissão.",
+      en: "Designed to replace fragmented spreadsheets and provide end-to-end visibility from pipeline to commission.",
+    },
+    status: { pt: "Em desenvolvimento ativo", en: "In active development" },
+    cta: { pt: "Ver no GitHub", en: "View on GitHub" },
+    href: "https://github.com/spullxxx/apolify-crm",
+    image: "/projects/apolify-crm.png",
+    accent: "#10b981",
+  },
+  {
+    slug: "sendix-radar",
+    title: "Sendix Radar",
+    subtitle: {
+      pt: "Radar de monitoramento georreferenciado, clima e telemetria em tempo real.",
+      en: "Real-time georeferenced monitoring, weather and telemetry radar.",
+    },
+    description: [
+      {
+        pt: "O **Sendix Radar** é uma plataforma operacional de monitoramento de risco e emergência construída para acompanhar ocorrências, clima severo e ativos críticos em múltiplas regiões do Brasil.",
+        en: "**Sendix Radar** is an operational risk and emergency monitoring platform built to track incidents, severe weather, and critical assets across multiple regions in Brazil.",
+      },
+      {
+        pt: "Ele cruza dados de fontes oficiais em tempo real — **NOAA METAR**, **USGS sísmico**, **INMET CAP v1.2**, focos de calor e notícias regionais — exibindo raios de impacto e exposição no Mapa Tático.",
+        en: "It correlates live official feeds — **NOAA METAR**, **USGS seismic**, **INMET CAP v1.2**, fire hotspots, and regional news — displaying impact radii and exposure on the Tactical Map.",
+      },
+      {
+        pt: "Também gera relatórios **PDF auditáveis com SHA-256** sob demanda direto de qualquer alerta e consolida um **BI Executivo diário** automático às 00:00 via workers agendados.",
+        en: "It also generates on-demand **SHA-256 auditable PDF reports** from any alert and compiles an automated **daily Executive BI** at midnight via scheduled workers.",
+      },
+    ],
+    featuresLead: { pt: "Principais recursos:", en: "Key features:" },
+    features: [
+      {
+        title: { pt: "Telemetria & Fontes", en: "Telemetry & Feeds" },
+        items: [
+          same("NOAA METAR & USGS"),
+          same("INMET CAP v1.2"),
+          { pt: "Monitoramento regional", en: "Regional news & feeds" },
+        ],
+      },
+      {
+        title: { pt: "Mapa Tático", en: "Tactical Map" },
+        items: [
+          same("MapLibre GL + PMTiles"),
+          { pt: "Raios de impacto e ativos", en: "Impact radii & assets" },
+          { pt: "Linha do tempo (Playback)", en: "Timeline playback" },
+        ],
+      },
+      {
+        title: { pt: "Automação & BI", en: "Automation & BI" },
+        items: [
+          { pt: "Relatórios PDF (SHA-256)", en: "Auditable PDF reports" },
+          { pt: "BI Executivo diário", en: "Daily Executive BI" },
+          { pt: "Fila tática em tempo real", en: "Real-time tactical queue" },
+        ],
+      },
+      {
+        title: { pt: "Stack", en: "Stack" },
+        items: [same("Next.js 15 + React 19"), same("Python + FastAPI"), same("APScheduler")],
+      },
+    ],
+    closing: {
+      pt: "Operando em produção com atualização contínua e rastreabilidade completa de ocorrências.",
+      en: "Running in production with continuous updates and full incident traceability.",
+    },
+    status: { pt: "Em produção", en: "In production" },
+    cta: { pt: "Acessar sistema", en: "Open platform" },
+    href: "https://www.sendixradar.com",
+    image: "/projects/sendix-radar.png",
+    accent: "#3b82f6",
+  },
 ];
 
 export const webProjectsIntro = {
